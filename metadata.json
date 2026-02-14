@@ -1,0 +1,7 @@
+{
+  "name": "PomodoroSegregator - Tomato Smart Dashboard",
+  "description": "A high-performance management dashboard for ESP32-powered tomato segregation systems, featuring real-time ripening stats, financial analytics, and AI-driven agricultural insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
